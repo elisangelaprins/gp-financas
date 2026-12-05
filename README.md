@@ -2,7 +2,7 @@
 
 # 💰 GP Finanças
 
-**API REST para gestão financeira pessoal com suporte a MEI** — separação entre movimentações pessoais (PF) e do negócio (PJ), controle de receitas e despesas, orçamentos por categoria, dashboards analíticos e exportação de relatórios em PDF/CSV.
+**API REST para gestão financeira pessoal com suporte a MEI** - separação entre movimentações pessoais (PF) e do negócio (PJ), controle de receitas e despesas, orçamentos por categoria, dashboards analíticos e exportação de relatórios em PDF/CSV.
 
 Construída com as decisões de segurança e organização que um sistema financeiro real exige: autenticação via JWT + cookies HTTP-only, rate limiting e documentação interativa via Swagger.
 
