@@ -2,9 +2,9 @@
 
 # 💰 GP Finanças
 
-**API REST para gestão financeira pessoal** — controle de receitas e despesas, orçamentos por categoria, dashboards analíticos e exportação de relatórios em PDF/CSV.
+**API REST para gestão financeira pessoal com suporte a MEI** — separação entre movimentações pessoais (PF) e do negócio (PJ), controle de receitas e despesas, orçamentos por categoria, dashboards analíticos e exportação de relatórios em PDF/CSV.
 
-Construída para simular um produto real de fintech, com autenticação segura via JWT + cookies HTTP-only, rate limiting, documentação interativa via Swagger e arquitetura em camadas.
+Construída com as decisões de segurança e organização que um sistema financeiro real exige: autenticação via JWT + cookies HTTP-only, rate limiting e documentação interativa via Swagger.
 
 ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
